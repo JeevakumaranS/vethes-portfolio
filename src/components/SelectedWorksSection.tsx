@@ -10,7 +10,7 @@ import papaJohnsThumbnail from "@/assets/thumbnails/papa john pic00090153.jpg.jp
 import rifleThumbnail from "@/assets/thumbnails/Rifle pic.jpg.jpeg";
 import pothysThumbnail from "@/assets/thumbnails/Pothys pic.jpg.jpeg";
 import sierraEvThumbnail from "@/assets/thumbnails/sierra ev1_00109731.jpg.jpeg";
-import testimonialThumbnail from "@/assets/thumbnails/testimonial00086400.jpg.jpeg";
+import cakeThumbnail from "@/assets/thumbnails/Plum Cake.jpg.jpeg";
 
 const itemVariants: Variants = {
   hidden: { opacity: 0, y: 35, filter: "blur(6px)" },
@@ -223,27 +223,27 @@ export const SelectedWorksSection: React.FC = () => {
           className="mx-auto flex flex-col gap-4 sm:gap-5 lg:w-3/4 lg:gap-6"
         >
           {/* FIRST HALF: Asymmetric Layout matching user photo */}
-          {/* Left: 1 (2:3 Sierra EV) | Right: 2 (3:2 Papa Johns) + 3 (3:2 WorkEZ) */}
+          {/* Left: 1 (SLAM Fitness) | Right: 2 (3:2 Papa Johns) + 3 (3:2 WorkEZ) */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5 lg:gap-6 items-stretch">
-            {/* 1. Sierra EV (2:3) */}
+            {/* 1. SLAM Fitness (4:5) */}
             <motion.div
               variants={itemVariants}
               className="w-full h-full flex flex-col"
             >
               <SelectedWorkCard
-                title="new arrival new era "
-                subtitle="Sierra EV • Launch Film"
+                title="Lock on Level UP"
+                subtitle="SLAM Fitness Studio • Opening Promo"
+                aspectRatio="4 / 5"
                 className="w-full h-full flex-1 aspect-[4/5] md:aspect-auto"
-                href="/project/sierra-ev"
+                href="/project/slam-fitness"
               >
                 <Image
-                  src={sierraEvThumbnail}
-                  alt="Sierra EV Launch Film"
+                  src={rifleThumbnail}
+                  alt="SLAM Fitness Studio Opening Promo"
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"
                   quality={90}
-                  className="object-cover object-[50%_40%]"
-                  priority
+                  className="object-cover"
                 />
               </SelectedWorkCard>
             </motion.div>
@@ -290,68 +290,69 @@ export const SelectedWorksSection: React.FC = () => {
             </div>
           </div>
 
-          {/* SECOND HALF: Asymmetric Layout matching user photo */}
-          {/* Row 1: 4 (4:5 Lock on Level UP) & 5 (4:5 A Reason to Shine) */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5 lg:gap-6">
-            {/* 4. SLAM Fitness (4:5) */}
+          {/* Featured portrait row matching the reference */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5 lg:gap-6">
+            {/* Sierra EV */}
             <motion.div variants={itemVariants} className="w-full">
               <SelectedWorkCard
-                title="Lock on Level UP"
-                subtitle="SLAM Fitness Studio • Opening Promo"
-                aspectRatio="4 / 5"
-                className="aspect-[4/5]"
-                href="/project/slam-fitness"
+                title="new arrival new era "
+                subtitle="Sierra EV • Launch Film"
+                aspectRatio="3 / 5"
+                className="aspect-[3/5]"
+                href="/project/sierra-ev"
               >
                 <Image
-                  src={rifleThumbnail}
-                  alt="SLAM Fitness Studio Opening Promo"
+                  src={sierraEvThumbnail}
+                  alt="Sierra EV Launch Film"
                   fill
-                  sizes="(max-width: 768px) 100vw, 50vw"
+                  sizes="(max-width: 768px) 100vw, 33vw"
                   quality={90}
-                  className="object-cover"
+                  className="object-cover object-[50%_40%]"
+                  priority
                 />
               </SelectedWorkCard>
             </motion.div>
 
-            {/* 5. Pothys Swarna Mahal (4:5) */}
+            {/* Pothys Swarna Mahal */}
             <motion.div variants={itemVariants} className="w-full">
               <SelectedWorkCard
                 title="A REASON TO SHINE"
                 subtitle="Pothys Swarna Mahal • Promotional Film"
-                aspectRatio="4 / 5"
-                className="aspect-[4/5]"
+                aspectRatio="3 / 5"
+                className="aspect-[3/5]"
                 href="/project/pothys-swarnamahal"
               >
                 <Image
                   src={pothysThumbnail}
                   alt="Pothys Swarna Mahal Promotional Film"
                   fill
-                  sizes="(max-width: 768px) 100vw, 50vw"
+                  sizes="(max-width: 768px) 100vw, 33vw"
                   quality={90}
                   className="object-cover object-[50%_35%]"
                 />
               </SelectedWorkCard>
             </motion.div>
-          </div>
 
-          {/* Row 2: 6 (A Legacy Reborn - 3:2 mobile, 21:9 desktop) */}
-          <motion.div variants={itemVariants} className="w-full">
-            <SelectedWorkCard
-              title="A Legacy reborn"
-              subtitle="Tata Sierra • Testimonial Film"
-              className="w-full aspect-[3/2] md:aspect-[21/9]"
-              href="/project/sierra-testimonial"
-            >
-              <Image
-                src={testimonialThumbnail}
-                alt="Tata Sierra Testimonial Film"
-                fill
-                sizes="100vw"
-                quality={90}
-                className="object-cover object-center"
-              />
-            </SelectedWorkCard>
-          </motion.div>
+            {/* Courtyard Cake Campaign */}
+            <motion.div variants={itemVariants} className="w-full">
+              <SelectedWorkCard
+                title="A Taste of Christmas"
+                subtitle="Courtyard • Cake Campaign"
+                aspectRatio="3 / 5"
+                className="aspect-[3/5]"
+                href="/project/courtyard-cake-campaign"
+              >
+                <Image
+                  src={cakeThumbnail}
+                  alt="A Taste of Christmas - Courtyard Cake Campaign"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  quality={90}
+                  className="object-cover"
+                />
+              </SelectedWorkCard>
+            </motion.div>
+          </div>
         </motion.div>
       </div>
     </section>

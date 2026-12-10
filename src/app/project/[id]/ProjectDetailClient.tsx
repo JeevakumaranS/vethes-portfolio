@@ -15,6 +15,7 @@ const NEXT_PROJECT_ORDER = [
   "sierra-ev",
   "papa-johns",
   "pothys-swarnamahal",
+  "courtyard-cake-campaign",
   "sierra-testimonial",
 ] as const;
 

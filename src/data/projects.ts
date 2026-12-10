@@ -3,6 +3,7 @@ import workezThumbnail from "@/assets/thumbnails/workez.jpg.jpeg";
 import rifleThumbnail from "@/assets/thumbnails/Rifle pic.jpg.jpeg";
 import pothysThumbnail from "@/assets/thumbnails/Pothys pic.jpg.jpeg";
 import papaJohnsThumbnail from "@/assets/thumbnails/papa john pic00090153.jpg.jpeg";
+import cakeThumbnail from "@/assets/thumbnails/Plum Cake.jpg.jpeg";
 
 export const PROJECTS: Project[] = [
   {
@@ -98,5 +99,21 @@ export const PROJECTS: Project[] = [
     poster: pothysThumbnail.src,
     embedUrl:
       "https://player.vimeo.com/video/1247735250?autopause=0&player_id=0&app_id=58479",
+  },
+  {
+    id: "courtyard-cake-campaign",
+    title: "A Taste of Christmas",
+    subtitle: "Courtyard - Cake Campaign",
+    category: "commercial",
+    portfolioCategory: "cinematography",
+    description:
+      "A festive commercial for Bakes in Courtyard, Trichy, capturing the warmth and indulgence of Christmas through beautifully presented cakes, rich textures and appetising visuals. Through carefully composed frames and dynamic camera movements, the film brings out the festive spirit and irresistible appeal of the season.",
+    client: "Courtyard",
+    project: "Cake Campaign",
+    role: "Cinematography, Color Grading",
+    videoOrientation: "portrait",
+    poster: cakeThumbnail.src,
+    embedUrl:
+      "https://player.vimeo.com/video/1251064207?autopause=0&player_id=0&app_id=58479",
   },
 ];
