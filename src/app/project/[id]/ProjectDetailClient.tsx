@@ -11,12 +11,11 @@ import { PROJECTS } from "@/data/projects";
 
 const NEXT_PROJECT_ORDER = [
   "slam-fitness",
+  "courtyard-cake-campaign",
   "workez-walkthrough",
   "sierra-ev",
   "papa-johns",
   "pothys-swarnamahal",
-  "courtyard-cake-campaign",
-  "sierra-testimonial",
 ] as const;
 
 interface ProjectDetailClientProps {

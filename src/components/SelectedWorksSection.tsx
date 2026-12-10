@@ -313,26 +313,6 @@ export const SelectedWorksSection: React.FC = () => {
               </SelectedWorkCard>
             </motion.div>
 
-            {/* Pothys Swarna Mahal */}
-            <motion.div variants={itemVariants} className="w-full">
-              <SelectedWorkCard
-                title="A REASON TO SHINE"
-                subtitle="Pothys Swarna Mahal • Promotional Film"
-                aspectRatio="3 / 5"
-                className="aspect-[3/5]"
-                href="/project/pothys-swarnamahal"
-              >
-                <Image
-                  src={pothysThumbnail}
-                  alt="Pothys Swarna Mahal Promotional Film"
-                  fill
-                  sizes="(max-width: 768px) 100vw, 33vw"
-                  quality={90}
-                  className="object-cover object-[50%_35%]"
-                />
-              </SelectedWorkCard>
-            </motion.div>
-
             {/* Courtyard Cake Campaign */}
             <motion.div variants={itemVariants} className="w-full">
               <SelectedWorkCard
@@ -349,6 +329,26 @@ export const SelectedWorksSection: React.FC = () => {
                   sizes="(max-width: 768px) 100vw, 33vw"
                   quality={90}
                   className="object-cover"
+                />
+              </SelectedWorkCard>
+            </motion.div>
+
+            {/* Pothys Swarna Mahal */}
+            <motion.div variants={itemVariants} className="w-full">
+              <SelectedWorkCard
+                title="A REASON TO SHINE"
+                subtitle="Pothys Swarna Mahal • Promotional Film"
+                aspectRatio="3 / 5"
+                className="aspect-[3/5]"
+                href="/project/pothys-swarnamahal"
+              >
+                <Image
+                  src={pothysThumbnail}
+                  alt="Pothys Swarna Mahal Promotional Film"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  quality={90}
+                  className="object-cover object-[50%_35%]"
                 />
               </SelectedWorkCard>
             </motion.div>
