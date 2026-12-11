@@ -89,7 +89,7 @@ export function ProjectDetailClient({ id }: ProjectDetailClientProps) {
         )}
         {project.project && (
           <div className="min-w-0">
-            <dt className="text-[10px] tracking-[0.2em] text-[#A100FF] uppercase">
+            <dt className="text-[10px] font-bold tracking-[0.2em] text-[#A100FF] uppercase">
               Project
             </dt>
             <dd className="mt-2 font-bold text-silver-200">{project.project}</dd>
@@ -245,10 +245,10 @@ export function ProjectDetailClient({ id }: ProjectDetailClientProps) {
                       )}
                       {project.project && (
                         <div>
-                          <dt className="text-[9px] tracking-[0.2em] text-silver-500 uppercase">
+                          <dt className="text-[9px] font-bold tracking-[0.2em] text-silver-500 uppercase">
                             Project
                           </dt>
-                          <dd className="mt-1 text-silver-200">
+                          <dd className="mt-1 font-bold text-silver-200">
                             {project.project}
                           </dd>
                         </div>

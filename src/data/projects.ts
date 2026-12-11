@@ -61,7 +61,7 @@ export const PROJECTS: Project[] = [
     poster: papaJohnsThumbnail.src,
     description:
       "An independent spec commercial for Papa Johns, created in Bengaluru. Exploring the craft behind pizza-making, the film follows the process from freshly prepared dough to the final golden bake, bringing attention to the ingredients, textures and details that make every step special.",
-    brand: "Papa Johns",
+    client: "Papa Johns",
     project: "Spec Commercial",
     role: "Independent Production - Cinematography, Editing & Color Grading",
     videoOrientation: "landscape",
